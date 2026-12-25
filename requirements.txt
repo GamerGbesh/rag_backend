@@ -36,6 +36,6 @@ psycopg2-binary==2.9.10
 pydantic==2.10.6
 PyJWT==2.9.0
 PyMuPDF==1.25.4
-pypdf==5.4.0
+pypdf==7.4.2
 pytesseract==0.3.13
 python-pptx==1.0.2
